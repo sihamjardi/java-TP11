@@ -1,0 +1,5 @@
+Bonjour
+Ceci est un test
+Java est puissant
+Fin du fichier
+Nombre total de lignes copiées : 4
